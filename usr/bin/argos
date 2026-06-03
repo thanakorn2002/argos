@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+import webbrowser
+import urllib.parse
+print("--- ARGOS: The Hundred-Eyed OSINT ---")
+target_user = input("ใส่ยูเซอร์เนมเป้าหมายตรงนี้: ")
+query = f"site:facebook.com {target_user} -site:facebook.com/{target_user}"
+encoded_query = urllib.parse.quote(query)
+url = f"https://html.duckduckgo.com/html/?q={encoded_query}"
+print(f"argos กำลังสืบข้อมูลครับไอ้สัส: {target_user} ...")
+webbrowser.open(url)

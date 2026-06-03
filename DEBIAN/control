@@ -1,0 +1,8 @@
+Package: argos
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: python3, python3-request
+Description: Thai OSINT tool for searching digital footprints on Facebook.
+
